@@ -1,0 +1,7 @@
+# Ignore AWS local configuration settings
+.aws/
+credentials
+config
+
+# Ignore Mac system clutter
+.DS_Store
